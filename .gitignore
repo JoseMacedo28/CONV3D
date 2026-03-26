@@ -1,0 +1,12 @@
+*.log
+*.jou
+*.str
+.Xil/
+vivado_proj/*.cache/
+vivado_proj/*.hw/
+vivado_proj/*.ip_user_files/
+vivado_proj/*.runs/
+vivado_proj/*.sim/
+vivado_proj/*.gen/
+vivado_proj/*.srcs/utils_1/
+.DS_Store
